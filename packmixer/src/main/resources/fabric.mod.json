@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "packmixer",
+  "version": "1.0.0",
+  "name": "Pack Mixer",
+  "description": "Mix several resource packs by category and item",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.packmixer.PackMixerClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "fabric-api": "*", "java": ">=21" }
+}
